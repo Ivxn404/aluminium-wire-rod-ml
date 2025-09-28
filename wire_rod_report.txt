@@ -1,0 +1,27 @@
+=== Aluminium Wire Rod ML Quality Report ===
+
+Batch 1:
+  CastingTemp_C: 708
+  CoolingRate_Cmin: 126
+  DrawSpeed_mmin: 800
+  RodDia_mm: 9.45
+  Chem_Purity_pct: 99.9
+  Alloy_Si_pct: 0.08
+  Alloy_Mg_pct: 0.12
+  Predicted TensileStrength_MPa: 168.079
+  Predicted Elongation_pct: 33.486
+  Predicted Conductivity_MSperm: 60.761
+  Quality Status: Normal
+
+Batch 2:
+  CastingTemp_C: 735
+  CoolingRate_Cmin: 40
+  DrawSpeed_mmin: 950
+  RodDia_mm: 9.7
+  Chem_Purity_pct: 98.9
+  Alloy_Si_pct: 0.77
+  Alloy_Mg_pct: 0.05
+  Predicted TensileStrength_MPa: 164.461
+  Predicted Elongation_pct: 30.320
+  Predicted Conductivity_MSperm: 60.393
+  Quality Status: ANOMALY
